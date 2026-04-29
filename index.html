@@ -1,52 +1,133 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My eBook Store</title>
-  <style>
-    body {
-      font-family: Arial;
-      margin: 0;
-      background: #f4f4f4;
-      text-align: center;
-    }
-    header {
-      background: #333;
-      color: white;
-      padding: 20px;
-    }
-    .ebook {
-      background: white;
-      margin: 20px;
-      padding: 20px;
-      border-radius: 10px;
-    }
-    button {
-      background: green;
-      color: white;
-      padding: 10px 20px;
-      border: none;
-      cursor: pointer;
-      border-radius: 5px;
-    }
-  </style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altaf Alam eBook Store</title>
+
+<style>
+body {margin:0;font-family:sans-serif;background:#0f172a;color:white;}
+header {background:linear-gradient(90deg,#9333ea,#3b82f6);padding:50px;text-align:center;}
+nav {background:#020617;padding:15px;text-align:center;}
+nav a {color:white;margin:10px;text-decoration:none;font-weight:bold;}
+section {padding:40px;text-align:center;}
+
+.cards {display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card {background:#1e293b;padding:20px;border-radius:15px;width:260px;}
+.card img {width:100%;border-radius:10px;}
+
+button {background:#22c55e;border:none;padding:10px;color:white;border-radius:8px;width:100%;margin-top:8px;}
+
+.upi {background:#020617;padding:25px;border-radius:15px;}
+
+input,textarea {
+  width:80%;padding:10px;margin:5px;border-radius:5px;border:none;
+}
+
+footer {background:#020617;padding:20px;text-align:center;}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h1>My eBook Store</h1>
-  <p>Buy Best eBooks Online</p>
+<h1>📚 Altaf Alam eBook Store</h1>
+<p>Learn • Earn • Grow 🚀</p>
 </header>
 
-<div class="ebook">
-  <h2>My First eBook</h2>
-  <p>Price: ₹99</p>
-  <button onclick="buyNow()">Buy Now</button>
+<nav>
+<a href="#ebooks">eBooks</a>
+<a href="#payment">Payment</a>
+<a href="#reviews">Reviews</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="ebooks">
+<h2>🔥 Premium eBooks</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Make Money Online</h3>
+<p>₹99</p>
+<button onclick="buy()">Buy Now</button>
+<button onclick="sample()">Sample</button>
 </div>
 
+<div class="card">
+<img src="https://via.placeholder.com/250">
+<h3>Instagram Growth Guide</h3>
+<p>₹149</p>
+<button onclick="buy()">Buy Now</button>
+<button onclick="sample()">Sample</button>
+</div>
+
+</div>
+</section>
+
+<section id="payment">
+<h2>💳 Payment</h2>
+
+<div class="upi">
+<p><b>UPI:</b> imaltafalamm12@axl</p>
+<img src="qr.png" width="200"><br>
+<p>Pay → Screenshot → Send on WhatsApp</p>
+<button onclick="buy()">Send Screenshot</button>
+</div>
+</section>
+
+<section id="reviews">
+<h2>⭐ Reviews</h2>
+<p>🔥 "Best ebook ever!"</p>
+<p>🔥 "Mujhe earning start karne me help mili"</p>
+<p>🔥 "Value for money 💯"</p>
+</section>
+
+<section id="faq">
+<h2>❓ FAQ</h2>
+<p><b>Payment?</b> UPI / WhatsApp</p>
+<p><b>Delivery?</b> WhatsApp pe instantly</p>
+</section>
+
+<section>
+<h2>📥 Get eBook After Payment</h2>
+<p>Payment ke baad WhatsApp pe contact kare</p>
+<button onclick="buy()">Get Now</button>
+</section>
+
+<section id="contact">
+<h2>📞 Contact</h2>
+
+<p>WhatsApp: 8051778187</p>
+<p>Email: imaltafalamm12@gmail.com</p>
+
+<p>
+Instagram:
+<a href="https://www.instagram.com/imaltafalamm" target="_blank" style="color:skyblue;">
+@imaltafalamm
+</a>
+</p>
+
+<h3>Contact Form</h3>
+
+<input placeholder="Your Name"><br>
+<input placeholder="Your Email"><br>
+<textarea placeholder="Message"></textarea><br>
+<button onclick="alert('Message sent!')">Send</button>
+
+</section>
+
+<footer>
+<p>© 2026 Altaf Alam</p>
+</footer>
+
 <script>
-function buyNow() {
-  window.location.href = "https://wa.me/91XXXXXXXXXX";
+function buy(){
+window.location.href="https://wa.me/918051778187";
+}
+function sample(){
+alert("Sample ebook feature (file baad me add karna)");
 }
 </script>
 
